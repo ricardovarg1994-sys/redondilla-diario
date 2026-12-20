@@ -1,0 +1,9 @@
+{
+  "name": "Redondilla Diario",
+  "short_name": "Redondilla",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f7fc",
+  "theme_color": "#1d6fd6",
+  "icons": []
+}
