@@ -22,9 +22,6 @@ jobs:
         run: |
           npm run build
         continue-on-error: true
-      - name: Sync Capacitor
-        run: |
-          npx cap sync
       - name: Grant gradlew
         working-directory: android
         run: |
